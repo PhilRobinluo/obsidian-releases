@@ -1036,6 +1036,13 @@
     "repo": "zolrath/obsidian-auto-link-title"
   },
   {
+  "id": "obsidian-switch-to-cursor",
+  "name": "Obsidian to Cursor Bridge",
+  "author": "PhilRobinluo",
+  "description": "Seamlessly switch between Obsidian and Cursor editor with smart cursor position synchronization",
+  "repo": "PhilRobinluo/obsidian_switch_to_cursor"
+},
+  {
     "id": "python-lab-plugin",
     "name": "Python lab",
     "description": "An interface to experiment with Python scripts and more.",
